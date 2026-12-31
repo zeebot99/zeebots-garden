@@ -3,15 +3,15 @@
 ---
 
 # Welcome to my mind garden 🪴
-I'm [`zeebot`](https://zeebot.omg.lol), and this is where I do my public [[3 - Tags/digital gardening\|digital gardening]]. I write about whatever comes to mind.
+I'm [`zeebot`](https://zeebot.omg.lol), and this is where I do my public [[30 - Tags/digital gardening\|digital gardening]]. I write about whatever comes to mind.
 
-You can explore with the sidebar on the left, via the search bar, through the folders, the [[Changelog\|Changelog]], or my [[4 - Indexes/Sitemap\|Sitemap]]. Here's how this site is [[My digital garden's structure\|structured]].
+You can explore with the sidebar on the left, via the search bar, through the folders, the [[40 - Maps/42 - Meta/Changelog\|Changelog]], or my [[40 - Maps/Sitemap\|Sitemap]]. Here's how this site is [[40 - Maps/42 - Meta/My digital garden's structure\|structured]].
 
 >[!warning]+ 
 >These notes are for me, so they have my opinions and thoughts on the material. Also, I curse in these notes, so click away if that bothers you.
 
-Current focus: [[3 - Tags/notetaking\|notetaking]] 
-Previous focus: [[3 - Tags/memory\|memory]] & [[3 - Tags/creativity\|creativity]] 
+Current focus: [[30 - Tags/notetaking\|notetaking]] 
+Previous focus: [[30 - Tags/memory\|memory]] & [[30 - Tags/creativity\|creativity]] 
 
 >[!note]- note for me
 >To create a note, press `Ctrl + O`, type in your title, then press `Shift + Enter`.
